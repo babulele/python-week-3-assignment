@@ -5,8 +5,8 @@ def calculate_discount(price, discount_percentage):
     return price 
 
 #asks users to input price and discount percentage
-price = int(input("Enter the price: "))
-discount_percentage = int(input("Enter the discount percentage: "))
+price = float(input("Enter the price: "))
+discount_percentage = float(input("Enter the discount percentage: "))
 final_price = calculate_discount(price, discount_percentage)
 
 #prints the final price after applying the discount
